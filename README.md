@@ -6,77 +6,41 @@
 
 **BUILDING SYSTEMS. NOT JUST CODE.**
 
-[Projects](#selected-work) · [Independent work](#independent-work) · [Toolbox](#toolbox) · [Focus](#current-focus)
+[Projects](#projects) · [Web Development](#web-development) · [Stack](#stack)
 
 </div>
 
 ---
 
-## / ABOUT
+## / PROJECTS
 
-I build software around practical problems: autonomous agents, desktop automation, model infrastructure and web products.
+<img src="assets/neural-routing.svg" width="100%" alt="System routing diagram"/>
 
-I’m interested in the layer between an idea and a reliable working system — perception, decisions, tools, state and verification.
+**[RESHAL](https://github.com/s3tim/Reshal)** — AI agent for desktop automation and computer use.  
+*C# · .NET · Python · Computer Vision*
 
-## / SELECTED WORK
+**[LIGHTROUTER](https://github.com/s3tim/LightRouter)** — Local API and model router with fallback and usage control.  
+*C# · .NET 8 · SQLite*
 
-<img src="assets/neural-routing.svg" width="100%" alt="Animated system routing diagram"/>
+## / WEB DEVELOPMENT
 
-### [RESHAL](https://github.com/s3tim/Reshal)
+### Websites made to order
 
-**AI agent for computer use.**
+I build websites for businesses and individuals — from landing pages to full business websites.
 
-An agent designed to understand desktop interfaces, operate applications and complete multi-step tasks with observable outcomes.
+**Need a website?** [Let's talk →](https://bunnjess.ru)
 
-- C# / .NET · Python · Computer Vision
-- UI automation · tool orchestration · action verification
+Also building AI-powered bots and workflow automation at **[BUNNJESS](https://bunnjess.ru)**.
 
-### [LIGHTROUTER](https://github.com/s3tim/LightRouter)
+## / STACK
 
-**Local model and API router.**
-
-A lightweight routing layer for model providers, focused on fallback, usage control and a simple local setup.
-
-- C# · .NET 8 · ASP.NET Core · SQLite
-- Model routing · API compatibility · failover
-
-## / INDEPENDENT WORK
-
-### [BUNNJESS](https://bunnjess.ru)
-
-**From idea to working digital product.**
-
-Independent development work focused on:
-- Business websites and landing pages
-- AI-powered bots and workflow automation
-- Small digital products built around real requirements
-
-## / TOOLBOX
-
-| Area | Tools |
-|---|---|
-| Languages | C#, Python, C++ |
-| Backend | .NET, ASP.NET Core, REST APIs |
-| Data | SQLite, SQL |
-| Systems | Windows, Linux, PowerShell |
-| Workflow | Git, GitHub, automation |
-| Interests | AI agents, Computer Use, Computer Vision, infrastructure |
-
-## / CURRENT FOCUS
-
-- Making computer-use agents more reliable through structured perception and verified actions.
-- Building practical model-routing and fallback infrastructure.
-- Turning prototypes into maintainable tools.
-
-## / CONTACT
-
-- GitHub: [@s3tim](https://github.com/s3tim)
-- Bunnjess: [bunnjess.ru](https://bunnjess.ru)
+**Languages** · C# / Python / C++  
+**Backend** · .NET / ASP.NET Core / REST APIs  
+**Tools** · SQLite / Git / PowerShell  
+**Focus** · AI agents / Computer Use / Automation
 
 <div align="center">
 
 **ENGINEERING IN PROGRESS.**
-
-<sub>Designed with Markdown and original local SVG artwork. No external badge or image services.</sub>
 
 </div>
