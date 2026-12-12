@@ -1,46 +1,46 @@
 <div align="center">
 
-<img src="assets/terminal.svg" width="100%" alt="S3TIM terminal banner"/>
+<img src="assets/terminal.svg" width="100%" alt="Баннер S3TIM"/>
 
 # S3TIM
 
-**BUILDING SYSTEMS. NOT JUST CODE.**
+**СТРОЮ СИСТЕМЫ. А НЕ ПРОСТО ПИШУ КОД.**
 
-[Projects](#projects) · [Web Development](#web-development) · [Stack](#stack)
+[Проекты](#проекты) · [Разработка сайтов](#разработка-сайтов) · [Стек](#стек)
 
 </div>
 
 ---
 
-## / PROJECTS
+## / ПРОЕКТЫ
 
-<img src="assets/neural-routing.svg" width="100%" alt="System routing diagram"/>
+<img src="assets/neural-routing.svg" width="100%" alt="Схема маршрутизации"/>
 
-**[RESHAL](https://github.com/s3tim/Reshal)** — AI agent for desktop automation and computer use.  
+**[RESHAL](https://github.com/s3tim/Reshal)** — ИИ-агент для управления компьютером и автоматизации задач.  
 *C# · .NET · Python · Computer Vision*
 
-**[LIGHTROUTER](https://github.com/s3tim/LightRouter)** — Local API and model router with fallback and usage control.  
+**[LIGHTROUTER](https://github.com/s3tim/LightRouter)** — локальный маршрутизатор API и моделей с резервным переключением.  
 *C# · .NET 8 · SQLite*
 
-## / WEB DEVELOPMENT
+## / РАЗРАБОТКА САЙТОВ
 
-### Websites made to order
+### Делаю сайты на заказ
 
-I build websites for businesses and individuals — from landing pages to full business websites.
+Разрабатываю сайты для бизнеса и частных проектов: от лендингов до полноценных сайтов компаний.
 
-**Need a website?** [Let's talk →](https://bunnjess.ru)
+**Нужен сайт?** [Обсудим проект →](https://bunnjess.ru)
 
-Also building AI-powered bots and workflow automation at **[BUNNJESS](https://bunnjess.ru)**.
+Также создаю ИИ-ботов и автоматизацию под брендом **[BUNNJESS](https://bunnjess.ru)**.
 
-## / STACK
+## / СТЕК
 
-**Languages** · C# / Python / C++  
-**Backend** · .NET / ASP.NET Core / REST APIs  
-**Tools** · SQLite / Git / PowerShell  
-**Focus** · AI agents / Computer Use / Automation
+**Языки** · C# / Python / C++  
+**Backend** · .NET / ASP.NET Core / REST API  
+**Инструменты** · SQLite / Git / PowerShell  
+**Интересы** · ИИ-агенты / Computer Use / Автоматизация
 
 <div align="center">
 
-**ENGINEERING IN PROGRESS.**
+**В ПРОЦЕССЕ СОЗДАНИЯ.**
 
 </div>
