@@ -12,7 +12,7 @@
 
 <img src="https://skillicons.dev/icons?i=cs,cpp,py,dotnet,sqlite,html,css,js" height="46" alt="C sharp, C plus plus, Python, .NET, SQLite, HTML, CSS and JavaScript"/>
 <br/>
-<img src="https://skillicons.dev/icons?i=powershell,windows,linux,git,github,vscode,visualstudio,docker" height="46" alt="PowerShell, Windows, Linux, Git, GitHub, VS Code, Visual Studio and Docker"/>
+<img src="https://skillicons.dev/icons?i=powershell,windows,linux,git,github,vscode,visualstudio" height="46" alt="PowerShell, Windows, Linux, Git, GitHub, VS Code, Visual Studio and Docker"/>
 
 </div>
 
@@ -43,7 +43,7 @@
 **Языки:** C# · Python · C++ · SQL  
 **Разработка:** .NET · ASP.NET Core · HTML · CSS · JavaScript  
 **Инструменты:** SQLite · PowerShell · Git · Visual Studio · VS Code  
-**Среда:** Windows · Linux · Docker
+**Среда:** Windows · Linux · OpenCode · Ollama · OpenRouter
 
 **В ПРОЦЕССЕ СОЗДАНИЯ**
 
